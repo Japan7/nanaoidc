@@ -23,7 +23,7 @@
     "nitropack": "2.14.0",
     "oidc-provider": "8.8.1",
     "psl": "1.15.0",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "wildcard": "2.0.1"
   }
 }
